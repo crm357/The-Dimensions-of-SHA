@@ -16,6 +16,10 @@ d899a35c35d107b1d3ecfe0d8ce4cf83f2b68183a90347a542b039373f8fb8f90456d09105b9bc6c
 
 This is on the record. You'll need an array of quantum computers running in parallel, non-stop, with the crack attempt parceled out across the array -- for 5 years! -- uninterrupted! And then you'll give up.
 
-Why? Because God Almighty cannot break that lock. (Don't tell me that's just a series of random characters -- remember, I have the key that produces that lock)
+Why? Because God Almighty cannot break that lock. (Don't tell me that's just a series of random characters -- remember, I have the key that produces that lock).
 
-So fire up your supercomputers, your quantum computers, and have at it. Ram Jam Black Betty show me what you've got. The gauntlet is thrown.
+So fire up your supercomputers.  Your quantum computers.  And have at it.
+
+Ram Jam Black Betty show me what you've got.
+
+The gauntlet is thrown.
